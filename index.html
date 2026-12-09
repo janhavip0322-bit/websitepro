@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fff8ed">
+  <meta name="description" content="A tiny, joyful color playground. Make a palette, find your vibe, and take your colors with you.">
+  <title>Hue & You — a little color playground</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="page-shell">
+    <header class="topbar">
+      <a class="brand" href="#home" aria-label="Hue and You home"><span class="brand-mark" aria-hidden="true">✳</span> hue<span>&</span>you</a>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="#playground">Playground</a>
+        <a href="#about">Our little idea</a>
+      </nav>
+      <a class="top-cta" href="#playground">Find your colors <span aria-hidden="true">↗</span></a>
+    </header>
+
+    <main id="home">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <span class="eyebrow"><span class="eyebrow-dot"></span> YOUR DAILY DOSE OF COLOR</span>
+          <h1 id="hero-title">Make room<br>for <span class="headline-color">happy.</span></h1>
+          <p>Colors have a way of changing everything. Mix a little magic, find a palette that feels like you, and let your next big idea bloom.</p>
+          <a class="button button-dark" href="#playground">Let’s play <span aria-hidden="true">↓</span></a>
+          <div class="hero-note"><span class="tiny-sparkle" aria-hidden="true">✦</span> No rules. Just good colors.</div>
+        </div>
+        <div class="hero-art" aria-label="Colorful abstract shapes">
+          <div class="art-sun"></div>
+          <div class="art-orbit orbit-one"></div>
+          <div class="art-orbit orbit-two"></div>
+          <div class="art-blob blob-pink"></div>
+          <div class="art-blob blob-blue"></div>
+          <div class="art-flower" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><b></b></div>
+          <span class="art-caption caption-one">a little<br>more wonder</span>
+          <span class="art-caption caption-two">COLOR<br>OUTSIDE<br>THE LINES</span>
+          <span class="art-star star-one" aria-hidden="true">✳</span>
+          <span class="art-star star-two" aria-hidden="true">✦</span>
+          <span class="art-star star-three" aria-hidden="true">✳</span>
+        </div>
+      </section>
+
+      <section class="playground" id="playground" aria-labelledby="play-title">
+        <div class="section-heading">
+          <div>
+            <span class="eyebrow"><span class="eyebrow-dot dot-lilac"></span> THE COLOR PLAYGROUND</span>
+            <h2 id="play-title">What’s your <span>vibe?</span></h2>
+          </div>
+          <p>Tap a mood. Get a palette.<br>Keep the colors that feel like you.</p>
+        </div>
+
+        <div class="mood-row" role="group" aria-label="Choose a color mood">
+          <button class="mood-chip active" type="button" data-mood="sunny" aria-pressed="true"><span>☀</span> Sunny side</button>
+          <button class="mood-chip" type="button" data-mood="dreamy" aria-pressed="false"><span>☁</span> Daydream</button>
+          <button class="mood-chip" type="button" data-mood="bold" aria-pressed="false"><span>✹</span> Bold move</button>
+          <button class="mood-chip" type="button" data-mood="earthy" aria-pressed="false"><span>❋</span> Earthling</button>
+          <button class="mood-chip" type="button" data-mood="random" aria-pressed="false"><span>✳</span> Surprise me</button>
+        </div>
+
+        <div class="palette-card">
+          <div class="palette-topline"><div><span class="live-dot"></span><span id="palette-label">A little sunshine</span></div><span class="palette-count">PALETTE NO. <span id="palette-number">01</span></span></div>
+          <div class="swatches" id="swatches" aria-label="Generated colors"></div>
+          <div class="palette-footer">
+            <span class="hint"><span aria-hidden="true">↗</span> Tap any color to copy its code</span>
+            <button class="button button-color" id="shuffle-button" type="button"><span aria-hidden="true">⟳</span> Make another</button>
+          </div>
+        </div>
+        <p class="status-message" id="status-message" role="status" aria-live="polite"></p>
+      </section>
+
+      <section class="closing" id="about">
+        <div class="closing-spark" aria-hidden="true">✳</div>
+        <div><span class="eyebrow">A SMALL REMINDER</span><h2>There’s no such thing<br>as too much <span>color.</span></h2></div>
+        <p>Made for curious minds, happy accidents, and whatever you’re dreaming up next.</p>
+        <a href="#playground" aria-label="Go back to the color playground">Back to the fun <span aria-hidden="true">↑</span></a>
+      </section>
+    </main>
+
+    <footer><a class="brand footer-brand" href="#home"><span class="brand-mark" aria-hidden="true">✳</span> hue<span>&</span>you</a><span>Made with a little extra color <span class="footer-heart">♥</span></span><span>© 2025 Hue & You</span></footer>
+  </div>
+</body>
+</html>
